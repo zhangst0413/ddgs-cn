@@ -1,0 +1,23 @@
+[project]
+name = "ddgs-cn"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "zhangst0413", email = "zhangst0413@qq.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.16.3",
+]
+
+[project.scripts]
+ddgs-cn = "ddgs_cn:main"
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
