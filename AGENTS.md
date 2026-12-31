@@ -6,17 +6,17 @@
 
 ### 发布步骤
 
-1. 确保 `pyproject.toml` 中的版本号与即将推送的 tag 一致，例如版本为 `0.1.0` 时使用 `v0.1.0`。
+1. 确保 `pyproject.toml` 中的版本号与即将推送的 tag 一致，例如版本为 `0.1.1` 时使用 `v0.1.1`。
 2. 提交并推送代码：
    ```bash
    git add .
-   git commit -m "release: v0.1.0"
+   git commit -m "release: v0.1.1"
    git push
    ```
 3. 创建并推送 tag：
    ```bash
-   git tag v0.1.0
-   git push origin v0.1.0
+   git tag v0.1.1
+   git push origin v0.1.1
    ```
 4. 推送 tag 后，GitHub Actions 会自动执行 `ruff`/`ty` 检查、构建分发包并发布到 PyPI。
 

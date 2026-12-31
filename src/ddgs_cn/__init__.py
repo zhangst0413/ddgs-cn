@@ -5,7 +5,7 @@ from __future__ import annotations
 from .cli import cli, main
 from .ddgs import DDGS, DEFAULT_REGION
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ("DDGS", "DEFAULT_REGION", "__version__", "cli", "main")
 
 

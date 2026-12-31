@@ -81,7 +81,7 @@ def cli() -> None:
 @cli.command()
 def version() -> None:
     """打印 ddgs 与 ddgs-cn 的版本号。"""
-    click.echo(f"ddgs-cn 0.1.0 (ddgs {ddgs_version})")
+    click.echo(f"ddgs-cn 0.1.1 (ddgs {ddgs_version})")
 
 
 _region_help = "地区代码，例如 cn-zh（默认）、us-en"

@@ -1,7 +1,7 @@
 [project]
 name = "ddgs-cn"
-version = "0.1.0"
-description = "Add your description here"
+version = "0.1.1"
+description = "ddgs 的国内适配版，提供联网搜索与网页抓取能力"
 readme = "README.md"
 authors = [
     { name = "zhangst0413", email = "zhangst0413@qq.com" }
